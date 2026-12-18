@@ -1,3 +1,3 @@
-# Edge of Physics Publisher
+# Hypothetica Publisher
 
-Homepage and privacy policy for the private OAuth app that publishes to the Edge of Physics YouTube channel.
+Homepage and privacy policy for the private OAuth app that publishes to the Hypothetica YouTube channel (@AskHypotheticaScience).
